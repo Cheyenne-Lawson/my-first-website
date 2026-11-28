@@ -105,3 +105,19 @@ img {
     Box-sizing: border-box;
     cursor: pointer;
 }
+#submit-btn.complete {
+  background-color: #28a745;
+  color: white;
+  border: 2px solid #28a745;
+}
+#submit-btn.warning {
+  background-color: #28a745;
+  color: #fff3cd;
+  border: 3px solid #ffc107;
+  box-shadow: 0 0 8px rgba(255, 193, 7, 0.8);
+}
+#form-warning {
+  color: #d9534f;
+  font-weight: bold;
+  margin-top: 8px;
+}

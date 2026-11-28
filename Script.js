@@ -24,4 +24,9 @@ if (contactForm && submitBtn) {
     }
   });
 }
-
+const links = document.querySelectorAll("a");
+links.forEach((link) => {
+  link.addEventListener("click", (event) => {
+    event.currentTarget.style.color = "Red";
+  });
+});

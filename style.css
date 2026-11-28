@@ -117,7 +117,7 @@ img {
   box-shadow: 0 0 8px rgba(255, 193, 7, 0.8);
 }
 #form-warning {
-  color: #d9534f;
+  color: Red;
   font-weight: bold;
   margin-top: 8px;
 }

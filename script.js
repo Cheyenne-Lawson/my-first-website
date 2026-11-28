@@ -4,12 +4,9 @@ const warningText = document.querySelector("#form-warning");
 
 if (contactForm && submitBtn) {
   contactForm.addEventListener("submit", (event) => {
-    event.preventDefault(); // Stop the page from refreshing
-
-    // Reset previous button styles
+    event.preventDefault(); 
     submitBtn.classList.remove("complete", "warning");
 
-    // Check if all 'required' fields are filled out properly
     if (contactForm.checkValidity()) {
       submitBtn.classList.add("complete");
       submitBtn.textContent = "Sent!";

@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
      <link rel="stylesheet" href="style.css">
+     <script src="Scrit.js" defer></script>
     <header>About Me</header>
     <title>About Me</title>
 </head>
@@ -19,7 +20,7 @@
 </p> </h2>
 <section class="contact">
     <h2>Contact Me</h2>
-    <form action="/contact" method="post">
+   <form id="contact-form" action="/contact" method="post" novalidate>
         <label for="name">Name</label>
         <input id="name" name="name" type="text" required>
 
@@ -28,8 +29,8 @@
 
         <label for="message">Message</label>
         <textarea id="message" name="message" rows="5" required></textarea>
-
-        <button type="submit">Send message</button>
+        <button type="submit" id="submit-btn">Send message</button>
+        <p id="form-warning"></p>
     </form>
 </section>
 </body>

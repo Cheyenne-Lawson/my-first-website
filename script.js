@@ -30,3 +30,17 @@ links.forEach((link) => {
     event.currentTarget.style.color = "Red";
   });
 });
+const toggleBioBtn = document.querySelector("#toggle-bio-btn");
+const extraBio = document.querySelector("#extra-bio");
+
+if (toggleBioBtn && extraBio) {
+  toggleBioBtn.addEventListener("click", () => {
+    extraBio.classList.toggle("hidden");
+
+    if (extraBio.classList.contains("hidden")) {
+      toggleBioBtn.textContent = "Show More About Me";
+    } else {
+      toggleBioBtn.textContent = "Show Less";
+    }
+  });
+}

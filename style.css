@@ -124,3 +124,6 @@ img {
 .clicked-link {
   color: Red;
 }
+.hidden {
+  display: none;
+}

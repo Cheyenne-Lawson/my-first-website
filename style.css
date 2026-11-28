@@ -121,3 +121,6 @@ img {
   font-weight: bold;
   margin-top: 8px;
 }
+.clicked-link {
+  color: Red;
+}

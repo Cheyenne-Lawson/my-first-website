@@ -1,129 +1,177 @@
 @import url('https://fonts.googleapis.com/css2?family=Momo+Signature&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Playwrite+TZ:wght@100..400&display=swap');
-body{
-    Background-color: #b948b9cc;
-    font-family: "Playwrite TZ", cursive;
 
+body {
+  background-color: #b948b9cc;
+  font-family: "Playwrite TZ", cursive;
 }
 
-p{
-    color: #36054d;
-     background-color: #c23aa4d2;
-     padding: 20px;
-     font-size: 24px;
-     font-family: "Playwrite TZ", cursive;
+p {
+  color: #36054d;
+  background-color: #c23aa4d2;
+  padding: 20px;
+  font-size: 24px;
+  font-family: "Playwrite TZ", cursive;
 }
-.card{
-    background-color: #c23aa4d2;
-    border: 1px solid #61558dda;
-    border-radius: 5px;
-    padding: 20px;
-    margin-bottom: 40px;
-    Font-family: "Playwrite TZ", cursive;
+
+.card {
+  background-color: #c23aa4d2;
+  border: 1px solid #61558dda;
+  border-radius: 5px;
+  padding: 20px;
+  margin-bottom: 40px;
+  font-family: "Playwrite TZ", cursive;
 }
-header{
-    font-size: 32px;
-    color: #36054d;
-    padding: 20px;
-    margin-bottom: 20px;
-    border: 1px solid #61558dda;
-    background-color: #c23aa4d2;
-    border-radius: 5px;
-    font-family:"Momo Signature", cursive; 
+
+header {
+  font-size: 32px;
+  color: #36054d;
+  padding: 20px;
+  margin-bottom: 20px;
+  border: 1px solid #61558dda;
+  background-color: #c23aa4d2;
+  border-radius: 5px;
+  font-family: "Momo Signature", cursive;
 }
-header h1{
-    font-size: 32px;
-    margin: 0;
+
+header h1 {
+  font-size: 32px;
+  margin: 0;
 }
-.main-nav{
-    background-color: #b42065cc;
-    padding: 240px;
-    font-family: "Playwrite TZ", cursive;
+
+.main-nav {
+  background-color: #b42065cc;
+  padding: 20px;
+  font-family: "Playwrite TZ", cursive;
 }
-ul{
-    list-style-type: disc;
-    background-color: #c23aa4d2;
-    padding-left: 20px;
-    border: 1px solid #61558dda;
-    font-size: 24px;
-    font-family: "Playwrite TZ", cursive;
+
+ul {
+  list-style-type: disc;
+  background-color: #c23aa4d2;
+  padding-left: 20px;
+  border: 1px solid #61558dda;
+  font-size: 24px;
+  font-family: "Playwrite TZ", cursive;
 }
-.project-grid{
-    display:grid;
-    grid-template-columns: repeat(3, 1fr);    
-    gap:16px;
-    list-style-position: inside;
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  list-style-position: inside;
 }
-#project-list{
-    border-radius: 8px;
+
+#project-list {
+  border-radius: 8px;
 }
-@media(min-width:320px){
-    .project-grid{
-        grid-template-columns: repeat(1, 1fr);
-    }
+
+@media (min-width: 320px) {
+  .project-grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
 }
-@media (min-width:768px){
-    .project-grid{
-        grid-template-columns: repeat(2, 1fr);
-    }
+
+@media (min-width: 768px) {
+  .project-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
-@media (min-width:1200px){
-    .project-grid{
-        grid-template-columns: repeat(3, 1fr);
-    }
+
+@media (min-width: 1200px) {
+  .project-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
+
 img {
-    display: block;
-    width: 150px;
-    max-width: 100%;
-    height: auto;
-    margin: 0 auto;
+  display: block;
+  width: 150px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 20px;
 }
-.contact {
-    max-width: 300px;
-    margin: 0 auto 40px;
-    padding: 20px;
-    background-color: #c23aa4d2;
-    border: 1px solid #61558dda;
-    border-radius: 5px;
-    font-family: "Playwrite TZ", cursive;
+
+.contact,
+.weather-card {
+  max-width: 350px;
+  margin: 0 auto 40px;
+  padding: 20px;
+  background-color: #c23aa4d2;
+  border: 1px solid #61558dda;
+  border-radius: 5px;
+  font-family: "Playwrite TZ", cursive;
 }
+
 .contact label,
 .contact input,
-.contact textarea {
-    display: block;
-    width: 100%;
-    box-sizing: border-box;
-    margin-bottom: 12px;
+.contact textarea,
+.weather-card label,
+.weather-card input {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 12px;
 }
+
 .contact input,
-.contact textarea {
-    padding: 10px;
+.contact textarea,
+.weather-card input {
+  padding: 10px;
 }
-.contact button {
-    padding: 10px 16px;
-    Box-sizing: border-box;
-    cursor: pointer;
+
+.contact button,
+.weather-card button {
+  padding: 10px 16px;
+  box-sizing: border-box;
+  cursor: pointer;
 }
+
+#weather-result {
+  display: none;
+  margin-top: 16px;
+  padding: 14px;
+  background-color: #d85bbcd2;
+  border: 1px solid #61558dda;
+  border-radius: 5px;
+  color: #36054d;
+}
+
+#weather-result p {
+  background-color: transparent;
+  padding: 4px 0;
+  font-size: 18px;
+}
+
+.error-msg {
+  display: block;
+  color: #ffebee;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
 #submit-btn.complete {
   background-color: #28a745;
   color: white;
   border: 2px solid #28a745;
 }
+
 #submit-btn.warning {
-  background-color: #28a745;
+  background-color: #d97706;
   color: #fff3cd;
   border: 3px solid #ffc107;
   box-shadow: 0 0 8px rgba(255, 193, 7, 0.8);
 }
+
 #form-warning {
   color: Red;
   font-weight: bold;
   margin-top: 8px;
 }
+
 .clicked-link {
   color: Red;
 }
+
 .hidden {
   display: none;
 }

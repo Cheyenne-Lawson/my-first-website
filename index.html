@@ -1,40 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
- <head>
-       <link rel="stylesheet" href="style.css">
-       <script src="script.js" defer></script>
-<header> Home</header>
-    <title>Self Introduction Website Home</title>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <title>Self Introduction Website Home</title>
 </head>
 <body>
-<nav aria-label="Main Navigation">
-<div class="card">
-    <a href="index.html">Home</a>
-    <a href="projects.html">Projects</a>
-    <a href="about.html">About Me</a>
-</div>
-<h1>
-    <p>Welcome to my first website!
-</p> 
-</h1>
-<img src="myface.jpg" alt="Picture Of Me, Cheyenne">
-</nav>
-  </style>
-</head>
-<body>
-  <h2>How's The Weather?</h2>
-  <form id="weather-form" novalidate>
-    <label for="zip">5-Digit US ZIP Code</label>
-    <input type="text" id="zip" placeholder="e.g., 99208" maxlength="5" />
-    <span id="zip-error" class="error-msg"></span>
-    <button type="submit">See Today's Weather</button>
-  </form>
-  <div id="weather-result"></div>
-  <script>
-    const form = document.getElementById('weather-form');
-    const zipInput = document.getElementById('zip');
-    const zipError = document.getElementById('zip-error');
-    const weatherContainer = document.getElementById('weather-result');
-  </script>
+  <header>Home</header>
+
+  <nav aria-label="Main Navigation">
+    <div class="card">
+      <a href="index.html">Home</a>
+      <a href="projects.html">Projects</a>
+      <a href="about.html">About Me</a>
+    </div>
+  </nav>
+
+  <main>
+    <h1>Welcome to my first website!</h1>
+    <img src="myface.jpg" alt="Picture Of Me, Cheyenne">
+
+    <section>
+      <h2>How's The Weather?</h2>
+      <form id="weather-form" novalidate>
+        <label for="zip">5-Digit US ZIP Code</label>
+        <input type="text" id="zip" placeholder="e.g., 99208" maxlength="5" />
+        <span id="zip-error" class="error-msg"></span>
+        <button type="submit">See Today's Weather</button>
+      </form>
+      <div id="weather-result"></div>
+    </section>
+  </main>
 </body>
 </html>

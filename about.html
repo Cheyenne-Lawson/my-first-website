@@ -1,43 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-     <link rel="stylesheet" href="style.css">
-     <script src="script.js" defer></script>
-    <header>About Me</header>
-    <title>About Me</title>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <title>About Me</title>
 </head>
 <body>
-    <nav="Main Navigation">
+  <header>About Me</header>
+
+  <nav aria-label="Main Navigation">
     <div class="card">
-    <a href="index.html">Home</a>
-    <a href="projects.html">Projects</a>
-    <a href="about.html">About Me</a>
+      <a href="index.html">Home</a>
+      <a href="projects.html">Projects</a>
+      <a href="about.html">About Me</a>
     </div>
-    </nav>
-<h1><p>I am a 30 year old mother looking to build my life out with better oppurtunities by getting my degree in IT.
-</p></h1>
-<h2> <p>This is my second time going through college and I'm hoping it will be my last
-</p> </h2>
-<section class="contact">
-    <h2>Contact Me</h2>
-  <form id="contact-form" novalidate>
-    <label for="name">Name</label>
-    <input id="name" name="name" type="text" required>
+  </nav>
 
-    <label for="email">Email</label>
-    <input id="email" name="email" type="email" required>
+  <main>
+    <h1>I am a 30 year old mother looking to build my life out with better opportunities by getting my degree in IT.</h1>
+    <h2>This is my second time going through college and I'm hoping it will be my last.</h2>
 
-    <label for="message">Message</label>
-    <textarea id="message" name="message" rows="5" required></textarea>
-    <button type="submit" id="submit-btn">Send message</button>
-    <p id="form-warning"></p>
-</form>
-    </form>
-     <button id="toggle-bio-btn">Show More About Me</button>
+    <section class="contact">
+      <h2>Contact Me</h2>
+      <form id="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" required>
 
-<div id="extra-bio" class="hidden">
-  <p>Here are some fun facts about me: I took 4 years learning Japanese in high school! I am a mother to one daughter, 9. I love sushi to the point where I learned how to make it.</p>
-</div>
-</section>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit" id="submit-btn">Send message</button>
+        <p id="form-warning"></p>
+      </form>
+
+      <button id="toggle-bio-btn">Show More About Me</button>
+
+      <div id="extra-bio" class="hidden">
+        <p>Here are some fun facts about me: I took 4 years learning Japanese in high school! I am a mother to one daughter, 9. I love sushi to the point where I learned how to make it.</p>
+      </div>
+    </section>
+  </main>
 </body>
 </html>

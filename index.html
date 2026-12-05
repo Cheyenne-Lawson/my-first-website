@@ -19,5 +19,22 @@
 </h1>
 <img src="myface.jpg" alt="Picture Of Me, Cheyenne">
 </nav>
+  </style>
+</head>
+<body>
+  <h2>How's The Weather?</h2>
+  <form id="weather-form" novalidate>
+    <label for="zip">5-Digit US ZIP Code</label>
+    <input type="text" id="zip" placeholder="e.g., 99208" maxlength="5" />
+    <span id="zip-error" class="error-msg"></span>
+    <button type="submit">See Today's Weather</button>
+  </form>
+  <div id="weather-result"></div>
+  <script>
+    const form = document.getElementById('weather-form');
+    const zipInput = document.getElementById('zip');
+    const zipError = document.getElementById('zip-error');
+    const weatherContainer = document.getElementById('weather-result');
+  </script>
 </body>
 </html>
